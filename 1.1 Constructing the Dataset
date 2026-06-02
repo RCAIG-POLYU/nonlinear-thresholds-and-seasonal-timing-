@@ -74,7 +74,7 @@ OUT_NPZ = (
     f"/content/ALLCITIES_train_xy_LATEST1Y_"
     f"fine{FINE_DEG}_S{SPATIAL_SUBSAMPLE}_{int(SAMPLE_FRAC*100)}pct_TOP{CITY_LIMIT}.npz"
 )
-OUT_CITY_STATS = f"/content/city_sampling_stats_LATEST1Y_TOP{CITY_LIMIT}.csv"
+OUT_CITY_STATS = f"/content/city_sampling_stats_ALLCITIES{CITY_LIMIT}.csv"
 
 os.environ["GDAL_NUM_THREADS"] = "ALL_CPUS"
 os.environ["GDAL_CACHEMAX"]   = "2048"
